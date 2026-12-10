@@ -210,7 +210,7 @@
           <li><strong>Volatile RAM Ring Buffer:</strong> Audio input is captured into transient memory strictly for on-device real-time speech transcription.</li>
           <li><strong>Zero Disk Footprint:</strong> Raw audio files (.wav, .m4a, .mp3) are <em>never</em> written to local storage, temporary cache directories, or iCloud backup.</li>
           <li><strong>Deterministic Zero-Fill (memset_s):</strong> The moment a session concludes, the memory buffer is immediately scrubbed with <code>memset_s(0x00)</code>, guaranteeing that audio fragments cannot be recovered even through physical RAM analysis or forensic memory dumping.</li>
-          <li><strong>Cryptographic Proof-of-Erasure:</strong> Every purged session generates a hardware-backed SHA-256 erasure audit certificate anchored in the Apple Secure Enclave.</li>
+          <li><strong>Local Erasure Audit Record:</strong> Every purged session generates a local SHA-256 audit record on your device.</li>
         </ul>
       </section>
 
@@ -225,19 +225,18 @@
         </p>
         <ul>
           <li><strong>De-Identified Alias Protocol:</strong> Client profiles are organized strictly by anonymous pseudonyms (e.g., <code>C-2026-X</code>). Entering legal names, social security numbers, or national identification is prohibited by app policy.</li>
-          <li><strong>SQLCipher Hardware Encryption:</strong> Saved clinical drafts and longitudinal timelines are encrypted locally using AES-256 via SQLCipher. Key derivation is secured through Apple Secure Enclave (Key Tag: <code>com.vajrahowly.sanctuaryaegis.secureEnclaveKey</code>).</li>
+          <li><strong>SQLCipher Encryption:</strong> Saved clinical drafts and longitudinal timelines are encrypted locally using AES-256 via SQLCipher.</li>
         </ul>
       </section>
 
       <section>
-        <h2>3. Statutory Two-Party Wiretap Consent & Audio Gatekeeper</h2>
+        <h2>3. Two-Party Consent Checklist</h2>
         <p>
-          Numerous jurisdictions (including California under Penal Code § 632, Florida under Stat. § 934.03, Pennsylvania, and Taiwan Telecommunications Protection laws) require express two-party consent before recording or transcribing confidential communications.
+          Many jurisdictions require consent from all parties before recording or transcribing confidential sessions. Sanctuary Aegis provides a local consent checklist; clinicians remain responsible for meeting the laws that apply to them.
         </p>
         <ul>
-          <li><strong>Mandatory Pre-Flight Consent Gate:</strong> The application does not permit microphone activation until the clinician explicitly confirms that the client has received verbal disclosure and provided informed consent.</li>
-          <li><strong>Audible Acoustic Chime:</strong> An intentional, system-generated chime sounds upon recording initiation, serving as statutory notice of capture.</li>
-          <li><strong>Statutory Proof Logging:</strong> The time and confirmation of mutual consent are permanently embedded in the local clinical session audit trail.</li>
+          <li><strong>Consent Checklist:</strong> The clinician reviews and confirms that the client received disclosure and gave informed consent before recording starts.</li>
+          <li><strong>Local Consent Logging:</strong> The confirmation time is stored locally with the session record on your device.</li>
         </ul>
       </section>
 
@@ -252,21 +251,20 @@
       </section>
 
       <section>
-        <h2>5. Cross-Device Synchronization & Companion Mode</h2>
+        <h2>5. Local Export & Sharing</h2>
         <p>
-          When using iPhone as a Companion Node with Mac or iPad:
+          Session records and notes stay on your device unless you choose to export or share them:
         </p>
         <ul>
-          <li><strong>Apple Continuity Microphone:</strong> Audio is transmitted over Apple's native, peer-to-peer hardware link without passing through internet servers.</li>
-          <li><strong>Local Bonjour Pairing:</strong> Direct local-network peer-to-peer encrypted transmission occurs strictly within your local clinic Wi-Fi. No data leaves your room.</li>
-          <li><strong>AirDrop Transfer:</strong> Clinical note packages are transferred device-to-device via Apple's encrypted AirDrop protocol.</li>
+          <li><strong>System Print & Share Sheet:</strong> PDF reports are generated locally and leave the device only through the system print or share sheet (such as AirDrop or Save to Files) when you initiate it.</li>
+          <li><strong>Clipboard Copy:</strong> Copying plain text or a pseudonymized supervision dossier happens on the device.</li>
         </ul>
       </section>
 
       <section>
         <h2>6. Non-Diagnostic Medical Device Disclaimer</h2>
         <div class="warning-box">
-          <h4>FDA 21 CFR 860 & Apple App Store Guideline 1.4.1 Notice</h4>
+          <h4>Clinical Documentation & Non-Diagnostic Notice</h4>
           <p>
             Sanctuary Aegis provides on-device transcription, blank clinical note templates, an optional on-device AI assistant that drafts note text locally for the clinician to review, and local record management for licensed mental health professionals. It does not provide medical diagnosis, clinical treatment directives, emergency triage, or pharmaceutical prescription recommendations. Attending clinicians are solely responsible for writing, reviewing, and verifying all clinical notes.
           </p>

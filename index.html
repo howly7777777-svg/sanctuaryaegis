@@ -65,12 +65,12 @@
     "featureList": [
       "100% on-device real-time transcription with speaker labels",
       "Immediate RAM zero-fill purge after each session",
-      "Apple Secure Enclave hardware key derivation",
-      "Stanley-Brown Crisis Safety Plan Studio with Apple Wallet export",
+      "Encrypted local SQLCipher database storage",
+      "Stanley-Brown Crisis Safety Plan Studio with quick reference card preview",
       "Clinician-entered screener forms (PHQ-9, GAD-7, Columbia C-SSRS)",
-      "Apple Watch Haptic Clinical Copilot for discreet session pacing",
+      "Optional on-device AI note drafting via Apple Intelligence (supported devices, iOS 26 or later)",
       "Global Clinical Note Templates: SOAP, DAP, BIRP, CBT, KBV, NHS SBAR, HAS, Historia Clínica",
-      "De-identified Supervision Dossier with SHA-256 cryptographic seal"
+      "De-identified Supervision Dossier with local pseudonymization"
     ],
     "downloadUrl": "https://apps.apple.com/app/sanctuary-aegis-clinicalscribe/id6737158933",
     "author": {
@@ -705,7 +705,7 @@
       </div>
       <h1>The Clinical Documentation Workspace Built for<br><span>Absolute Client Sanctuary.</span></h1>
       <p class="hero-subtitle">
-        Zero cloud servers. Zero disk audio footprint. On-device real-time transcription in volatile RAM with cryptographic Proof-of-Erasure certification and blank clinical note templates you complete yourself.
+        Zero cloud servers. Zero disk audio footprint. On-device real-time transcription in volatile RAM with a local erasure audit record and blank clinical note templates you complete yourself.
       </p>
       <div class="cta-group">
         <a href="https://apps.apple.com/app/sanctuary-aegis-clinicalscribe/id6737158933" target="_blank" rel="noopener" class="btn-appstore">
@@ -740,13 +740,13 @@
         </div>
         <div class="spec-item">
           <div class="spec-icon">🔐</div>
-          <div class="spec-title">Apple Secure Enclave</div>
-          <div class="spec-desc">Hardware-isolated AES-GCM keys. Notes stored in local SQLCipher.</div>
+          <div class="spec-title">Encrypted Local Storage</div>
+          <div class="spec-desc">Notes are stored on the device in a local SQLCipher database.</div>
         </div>
         <div class="spec-item">
           <div class="spec-icon">⚖️</div>
-          <div class="spec-title">Two-Party Wiretap Safe</div>
-          <div class="spec-desc">Statutory audio start chime & client disclosure enforcement.</div>
+          <div class="spec-title">Consent Checklist</div>
+          <div class="spec-desc">Built-in checklist to confirm and log client consent before recording.</div>
         </div>
       </div>
     </section>
@@ -758,16 +758,16 @@
       <div class="feature-grid">
         <div class="feature-card">
           <div class="feature-badge badge-mint">Memory Safety</div>
-          <h3>Deterministic Proof-of-Erasure</h3>
-          <p>Upon completing a clinical session, audio is immediately destroyed in volatile memory via <code>memset_s</code> zero-fill. The system generates a cryptographic SHA-256 certificate signed by Apple Secure Enclave.</p>
-          <div class="code-chip">memset_s(buffer, 0x00, len) → SHA-256 Verified</div>
+          <h3>In-Memory Audio Zero-Fill</h3>
+          <p>Upon completing a clinical session, audio is immediately destroyed in volatile memory via <code>memset_s</code> zero-fill. A local SHA-256 audit record is generated, and no audio is written to disk.</p>
+          <div class="code-chip">memset_s(buffer, 0x00, len) → Local SHA-256 Record</div>
         </div>
 
         <div class="feature-card">
-          <div class="feature-badge badge-cyan">Legal Defense</div>
-          <h3>Two-Party Consent Enforcement</h3>
-          <p>Satisfies California Penal Code § 632, Florida Stat. § 934.03, and international wiretap statutes. Enforces client verbal consent and plays an audible start chime before the microphone opens.</p>
-          <div class="code-chip">Audio Chime Triggered • Consent Logged Locally</div>
+          <div class="feature-badge badge-cyan">Consent Workflow</div>
+          <h3>Two-Party Consent Checklist</h3>
+          <p>A built-in consent checklist lets clinicians confirm and log client informed consent locally before recording starts. Clinicians remain responsible for meeting the recording-consent laws that apply to them.</p>
+          <div class="code-chip">Consent Checklist • Logged Locally</div>
         </div>
 
         <div class="feature-card">
@@ -777,18 +777,13 @@
           <div class="code-chip">Clinician-Completed Templates • Encrypted Local Vault</div>
         </div>
 
-        <div class="feature-card">
-          <div class="feature-badge badge-orange">Continuous Continuity</div>
-          <h3>Mac, iPad & iPhone Companion</h3>
-          <p>Use Apple Continuity Microphone or pair iPhone as a standalone pocket companion via local Bonjour peer-to-peer encryption. Instant 2-second AirDrop import to your desktop Studio.</p>
-          <div class="code-chip">P2P Local Bonjour • Zero Router Port Forwarding</div>
-        </div>
+        
 
         <div class="feature-card">
           <div class="feature-badge badge-mint">Crisis Intervention</div>
           <h3>Stanley-Brown Safety Plan Studio</h3>
-          <p>Co-author standardized 6-step suicide prevention plans with clients. Supports instant export to native Apple Wallet (.pkpass) for immediate crisis card access on iPhone and Apple Watch.</p>
-          <div class="code-chip">Apple Wallet (.pkpass) • Local Secure Enclave Pass</div>
+          <p>Co-author standardized 6-step suicide prevention plans with clients. Includes an on-device quick reference card preview.</p>
+          <div class="code-chip">Stanley-Brown 6-Step • Local Reference Card</div>
         </div>
 
         <div class="feature-card">
@@ -799,10 +794,10 @@
         </div>
 
         <div class="feature-card">
-          <div class="feature-badge badge-purple">Discreet Pacing</div>
-          <h3>Apple Watch Haptic Clinical Copilot</h3>
-          <p>Preserve therapeutic rapport without glancing at the clock. Silent wrist haptic pulses notify you at 40 min (wrap-up), 48 min (summary), and 50 min (close), with real-time therapist HRV biofeedback.</p>
-          <div class="code-chip">WatchOS Haptic Pacing • Somatic Countertransference HRV</div>
+          <div class="feature-badge badge-orange">Local Export</div>
+          <h3>Offline PDF &amp; Supervision Dossier</h3>
+          <p>Generate clinical PDF reports locally through the system print and share sheet, or copy a pseudonymized supervision dossier with basic on-device masking.</p>
+          <div class="code-chip">Local PDF • On-Device Pseudonymization</div>
         </div>
       </div>
     </section>
@@ -855,7 +850,7 @@
         CLINICAL ADMINISTRATIVE MEMORANDUM & NON-DIAGNOSTIC NOTICE
       </div>
       <p class="disclaimer-text">
-        Sanctuary Aegis provides on-device transcription, blank clinical note templates, and local record management for licensed mental health professionals. An optional on-device AI assistant can draft note text on the device; the clinician reviews, edits and finalizes every note, and the app does not provide diagnoses, psychiatric prescriptions, or emergency triage recommendations, and does not constitute a medical device (FDA 21 CFR 860 and Apple App Store Review Guideline 1.4.1). Diagnostic and legal therapeutic authority resides exclusively with the attending clinician.
+        Sanctuary Aegis provides on-device transcription, clinical note templates, and local record management for licensed mental health professionals. On supported devices (Apple Intelligence, iOS 26 or later), an optional on-device AI assistant can draft note text for the clinician to review, edit and finalize; the app does not provide diagnoses, prescriptions, or emergency triage recommendations, and is not a medical device. Diagnostic and legal therapeutic authority resides exclusively with the attending clinician.
       </p>
     </div>
 
