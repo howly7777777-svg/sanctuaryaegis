@@ -4,8 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy • Sanctuary Aegis Zero-Knowledge Architecture</title>
-  <meta name="description" content="Sanctuary Aegis Zero-Knowledge, Zero-Cloud Privacy Policy. Full compliance with HIPAA, GDPR, California Two-Party Consent Wiretap Law, and Apple App Store Review Guidelines.">
+  <meta name="description" content="Sanctuary Aegis Zero-Knowledge, Zero-Cloud Privacy Policy. Audio and notes stay on your device, and no data is sent to us. Built with App Store privacy guidelines in mind.">
+  <meta name="theme-color" content="#0b0f17">
+  <meta name="apple-itunes-app" content="app-id=com.vajrahowly.sanctuaryaegis, app-argument=sanctuaryaegis://open">
   <link rel="canonical" href="https://howly7777777-svg.github.io/sanctuaryaegis/privacy.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://howly7777777-svg.github.io/sanctuaryaegis/privacy.html">
+  <meta property="og:title" content="Sanctuary Aegis • Zero-Knowledge & Zero-Cloud Privacy Policy">
+  <meta property="og:description" content="Privacy-protective workflows. All clinical speech processing is strictly on-device with zero server transmission.">
+  <meta property="og:image" content="https://howly7777777-svg.github.io/sanctuaryaegis/og-image.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sanctuary Aegis • Zero-Knowledge Privacy Architecture">
+  <meta name="twitter:description" content="100% On-Device, zero-cloud clinical privacy policy for therapists and healthcare professionals.">
+  <meta name="twitter:image" content="https://howly7777777-svg.github.io/sanctuaryaegis/og-image.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -182,7 +197,7 @@
       <div class="callout-box">
         <h3>🛡️ Fundamental Zero-Cloud Guarantee</h3>
         <p>
-          <strong>Sanctuary Aegis operates with an uncompromising zero-cloud architecture.</strong> We have zero external database servers, zero analytical tracking pipelines, and zero third-party AI endpoints. All audio processing, automatic transcription (via WhisperKit), cognitive reasoning, and note generation occur strictly inside the memory of your Apple device (iPhone, iPad, or Mac).
+          <strong>Sanctuary Aegis operates with an uncompromising zero-cloud architecture.</strong> We have zero external database servers, zero analytical tracking pipelines, and zero third-party AI endpoints. All audio processing, on-device real-time transcription, and manual note template editing occur strictly inside your Apple device (iPhone, iPad, or Mac), with no AI note generation or diagnosis.
         </p>
       </div>
 
@@ -192,7 +207,7 @@
           In traditional transcription software, recorded audio files are persisted to disk or streamed to external cloud servers. Sanctuary Aegis operates on an inverse principle:
         </p>
         <ul>
-          <li><strong>Volatile RAM Ring Buffer:</strong> Audio input is captured into transient, unmapped memory strictly for real-time speech tokenization on the Apple Neural Engine (ANE).</li>
+          <li><strong>Volatile RAM Ring Buffer:</strong> Audio input is captured into transient memory strictly for on-device real-time speech transcription.</li>
           <li><strong>Zero Disk Footprint:</strong> Raw audio files (.wav, .m4a, .mp3) are <em>never</em> written to local storage, temporary cache directories, or iCloud backup.</li>
           <li><strong>Deterministic Zero-Fill (memset_s):</strong> The moment a session concludes, the memory buffer is immediately scrubbed with <code>memset_s(0x00)</code>, guaranteeing that audio fragments cannot be recovered even through physical RAM analysis or forensic memory dumping.</li>
           <li><strong>Cryptographic Proof-of-Erasure:</strong> Every purged session generates a hardware-backed SHA-256 erasure audit certificate anchored in the Apple Secure Enclave.</li>
@@ -200,12 +215,10 @@
       </section>
 
       <section>
-        <h2>2. Protected Health Information (PHI) & HIPAA Compliance</h2>
+        <h2>2. Protected Health Information (PHI) & On-Device Processing</h2>
         <p>
-          Under the Health Insurance Portability and Accountability Act (HIPAA), covered entities require a Business Associate Agreement (BAA) when transmitting PHI to third-party cloud vendors.
-        </p>
-        <p>
-          Because Sanctuary Aegis never transmits data over any network, <strong>no PHI is ever processed by or disclosed to us or any cloud provider</strong>. Clinicians maintain 100% unilateral custody and control of all therapeutic records.
+          Because Sanctuary Aegis never transmits data over any network, <strong>no PHI is ever processed by or disclosed to us or any cloud provider</strong>. Audio and notes stay on your device, and no data is sent to us. The clinician remains responsible for their own record-keeping and privacy obligations.
+          Clinicians maintain 100% unilateral custody and control of all therapeutic records.
         </p>
         <ul>
           <li><strong>De-Identified Alias Protocol:</strong> Client profiles are organized strictly by anonymous pseudonyms (e.g., <code>C-2026-X</code>). Entering legal names, social security numbers, or national identification is prohibited by app policy.</li>
@@ -252,7 +265,7 @@
         <div class="warning-box">
           <h4>FDA 21 CFR 860 & Apple App Store Guideline 1.4.1 Notice</h4>
           <p>
-            Sanctuary Aegis is an administrative scribing tool intended to streamline clinical documentation for licensed mental health professionals. It does not provide autonomous medical diagnosis, clinical treatment directives, emergency triage, or pharmaceutical prescription recommendations. Attending clinicians are solely responsible for reviewing, editing, and verifying all generated notes.
+            Sanctuary Aegis provides on-device transcription, blank clinical note templates, and local record management for licensed mental health professionals. It does not generate notes, provide medical diagnosis, clinical treatment directives, emergency triage, or pharmaceutical prescription recommendations. Attending clinicians are solely responsible for writing, reviewing, and verifying all clinical notes.
           </p>
         </div>
       </section>

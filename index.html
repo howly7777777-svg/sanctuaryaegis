@@ -3,9 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sanctuary Aegis • 100% On-Device Zero-Knowledge Clinical Scribe</title>
-  <meta name="description" content="Sanctuary Aegis (庇護之盾) is an on-device, zero-knowledge clinical scribe for psychotherapists, psychiatrists, and clinical psychologists. Powered by WhisperKit and Apple Neural Engine. Zero cloud. Zero disk audio footprint.">
+  <title>Sanctuary Aegis • 100% On-Device Clinical Note Templates &amp; Transcription</title>
+  <meta name="description" content="Sanctuary Aegis (庇護之盾) is an on-device, zero-knowledge clinical documentation app for psychotherapists, psychiatrists, and clinical psychologists. On-device real-time transcription with speaker labels, SOAP, DAP, BIRP &amp; CBT note templates you complete yourself, Stanley-Brown safety planning, and clinician-entered PHQ-9/GAD-7 score logs. Zero cloud. Zero audio disk footprint.">
+  <meta name="keywords" content="therapy notes,clinical scribe,SOAP note,psychologist,psychiatry,psychotherapy,EHR,mental health,CBT,speech to text,Stanley-Brown,PHQ-9,GAD-7,心理師,諮商紀錄,逐字稿,公認心理師,임상심리,Psychotherapie,Historia Clinica">
+  <meta name="author" content="Vajra Howly">
+  <meta name="theme-color" content="#0b0f17">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sanctuary Aegis">
+
+  <!-- Apple Smart App Banner for Safari on iOS & iPadOS -->
+  <meta name="apple-itunes-app" content="app-id=com.vajrahowly.sanctuaryaegis, app-argument=sanctuaryaegis://open">
+
   <link rel="canonical" href="https://howly7777777-svg.github.io/sanctuaryaegis/index.html">
+
+  <!-- Open Graph / Facebook / LinkedIn / iMessage Rich Link Previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://howly7777777-svg.github.io/sanctuaryaegis/index.html">
+  <meta property="og:title" content="Sanctuary Aegis • 100% On-Device Clinical Note Templates &amp; Transcription">
+  <meta property="og:description" content="Zero cloud. Zero compromise. On-device real-time transcription, offline clinical note templates (SOAP/DAP/BIRP/CBT) you complete yourself, Stanley-Brown Safety Plans &amp; PHQ-9/GAD-7 score logging.">
+  <meta property="og:image" content="https://howly7777777-svg.github.io/sanctuaryaegis/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Sanctuary Aegis ClinicalScribe">
+
+  <!-- Twitter / X Card Previews -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://howly7777777-svg.github.io/sanctuaryaegis/index.html">
+  <meta name="twitter:title" content="Sanctuary Aegis • 100% On-Device Clinical Note Templates &amp; Transcription">
+  <meta name="twitter:description" content="Zero cloud. Zero disk audio footprint. Clinical documentation on Apple Silicon.">
+  <meta name="twitter:image" content="https://howly7777777-svg.github.io/sanctuaryaegis/og-image.jpg">
+
+  <!-- Schema.org JSON-LD Structured Data for Google & Search Engine Rich Snippets -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Sanctuary Aegis ClinicalScribe",
+    "alternateName": "庇護之盾 臨床病歷筆記",
+    "operatingSystem": "iOS 15.0+, iPadOS 15.0+, macOS 12.0+",
+    "applicationCategory": "MedicalApplication",
+    "applicationSubCategory": "Clinical Documentation & Psychiatric Scribe",
+    "offers": [
+      {
+        "@type": "Offer",
+        "price": "199.99",
+        "priceCurrency": "USD",
+        "name": "Sanctuary Aegis Pro (Annual) with 7-Day Free Trial",
+        "category": "Auto-Renewing Subscription"
+      },
+      {
+        "@type": "Offer",
+        "price": "399.99",
+        "priceCurrency": "USD",
+        "name": "Sanctuary Aegis Lifetime License",
+        "category": "One-Time Purchase"
+      }
+    ],
+    "description": "100% on-device real-time transcription, clinical note templates you complete yourself, and encrypted local record management for psychotherapists, psychiatrists, and clinical psychologists. Audio and notes stay on device, and no data is sent to us.",
+    "softwareRequirements": "Apple Silicon (M1/M2/M3/M4 or A14 Bionic and later)",
+    "featureList": [
+      "100% on-device real-time transcription with speaker labels",
+      "Immediate RAM zero-fill purge after each session",
+      "Apple Secure Enclave hardware key derivation",
+      "Stanley-Brown Crisis Safety Plan Studio with Apple Wallet export",
+      "Clinician-entered screener forms (PHQ-9, GAD-7, Columbia C-SSRS)",
+      "Apple Watch Haptic Clinical Copilot for discreet session pacing",
+      "Global Clinical Note Templates: SOAP, DAP, BIRP, CBT, KBV, NHS SBAR, HAS, Historia Clínica",
+      "De-identified Supervision Dossier with SHA-256 cryptographic seal"
+    ],
+    "downloadUrl": "https://apps.apple.com/app/sanctuary-aegis-clinicalscribe/id6737158933",
+    "author": {
+      "@type": "Organization",
+      "name": "Vajra Howly",
+      "url": "https://howly7777777-svg.github.io/sanctuaryaegis/index.html"
+    }
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -446,12 +520,150 @@
       color: var(--mint);
     }
 
+    /* App Store Badges & Smart App Banner */
+    .btn-appstore {
+      padding: 14px 28px;
+      background: #000000;
+      color: #ffffff;
+      font-weight: 700;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn-appstore:hover {
+      background: #111827;
+      border-color: var(--mint);
+      box-shadow: 0 8px 24px var(--mint-glow);
+      transform: translateY(-2px);
+      color: #ffffff;
+    }
+
+    .smart-app-banner {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 32px);
+      max-width: 520px;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(52, 211, 153, 0.4);
+      border-radius: 18px;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6), 0 0 24px rgba(16, 185, 129, 0.25);
+      z-index: 9999;
+      animation: bannerSlideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes bannerSlideUp {
+      from { transform: translate(-50%, 100px); opacity: 0; }
+      to { transform: translate(-50%, 0); opacity: 1; }
+    }
+
+    .smart-banner-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .smart-banner-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      flex-shrink: 0;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .smart-banner-text {
+      min-width: 0;
+    }
+
+    .smart-banner-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #ffffff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .smart-banner-sub {
+      font-size: 0.76rem;
+      color: var(--mint);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+    }
+
+    .smart-banner-stars {
+      color: #fbbf24;
+      font-size: 0.72rem;
+      letter-spacing: 1px;
+    }
+
+    .smart-banner-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .smart-banner-btn {
+      padding: 8px 18px;
+      background: linear-gradient(135deg, var(--mint), #059669);
+      color: #0b0f17;
+      font-weight: 700;
+      font-size: 0.85rem;
+      border-radius: 9999px;
+      text-decoration: none;
+      box-shadow: 0 4px 14px var(--mint-glow);
+      transition: transform 0.15s;
+    }
+
+    .smart-banner-btn:hover {
+      transform: scale(1.05);
+    }
+
+    .smart-banner-close {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 6px;
+      font-size: 1.2rem;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.2s;
+    }
+
+    .smart-banner-close:hover {
+      color: #ffffff;
+    }
+
     @media (max-width: 768px) {
       .hero h1 { font-size: 2.3rem; }
       .feature-grid { grid-template-columns: 1fr; }
       footer { flex-direction: column; text-align: center; }
       footer div { margin-top: 10px; }
       footer a { margin: 0 10px; }
+      .smart-app-banner { bottom: 12px; width: calc(100% - 24px); }
     }
   </style>
 </head>
@@ -489,13 +701,22 @@
     <section class="hero">
       <div class="pill-badge">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        100% On-Device • Apple Silicon Neural Engine • Zero-Knowledge
+        100% On-Device • Zero-Cloud • Zero-Knowledge
       </div>
-      <h1>The Clinical Scribe Built for<br><span>Absolute Client Sanctuary.</span></h1>
+      <h1>The Clinical Documentation Workspace Built for<br><span>Absolute Client Sanctuary.</span></h1>
       <p class="hero-subtitle">
-        Zero cloud servers. Zero disk audio footprint. Continuous in-memory streaming on Apple Neural Engine with cryptographic Proof-of-Erasure certification.
+        Zero cloud servers. Zero disk audio footprint. On-device real-time transcription in volatile RAM with cryptographic Proof-of-Erasure certification and blank clinical note templates you complete yourself.
       </p>
       <div class="cta-group">
+        <a href="https://apps.apple.com/app/sanctuary-aegis-clinicalscribe/id6737158933" target="_blank" rel="noopener" class="btn-appstore">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.85c.66-.82 1.11-1.95.99-3.09-1 .04-2.15.66-2.82 1.45-.59.68-1.11 1.83-.97 2.94 1.11.09 2.19-.57 2.8-1.3z"/>
+          </svg>
+          <div style="text-align: left; line-height: 1.15;">
+            <div style="font-size: 0.72rem; font-weight: 500; color: #94a3b8;">Download on the</div>
+            <div style="font-size: 1.05rem; font-weight: 700;">App Store</div>
+          </div>
+        </a>
         <a href="#features" class="btn-primary">
           Explore Architecture
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
@@ -509,13 +730,13 @@
       <div class="specs-grid">
         <div class="spec-item">
           <div class="spec-icon">⚡</div>
-          <div class="spec-title">WhisperKit On-Device</div>
-          <div class="spec-desc">Runs entirely on Apple ANE & Metal. Zero external API calls.</div>
+          <div class="spec-title">On-Device Speech</div>
+          <div class="spec-desc">Real-time transcription runs entirely on your Apple device. Zero external API calls.</div>
         </div>
         <div class="spec-item">
           <div class="spec-icon">🛡️</div>
           <div class="spec-title">RAM Zero-Fill Purge</div>
-          <div class="spec-desc">Audio is overwritten via memset_s(0x00) immediately upon note extraction.</div>
+          <div class="spec-desc">Audio is overwritten via memset_s(0x00) immediately when the session ends.</div>
         </div>
         <div class="spec-item">
           <div class="spec-icon">🔐</div>
@@ -532,7 +753,7 @@
 
     <section id="features">
       <h2 class="section-title">Engineered to Defend Clinicians & Clients</h2>
-      <p class="section-desc">Traditional AI scribes upload intimate therapy audio to third-party clouds. Sanctuary Aegis keeps every byte quarantined on your Apple device.</p>
+      <p class="section-desc">Cloud transcription tools upload intimate therapy audio to third-party servers. Sanctuary Aegis keeps every byte quarantined on your Apple device.</p>
 
       <div class="feature-grid">
         <div class="feature-card">
@@ -550,10 +771,10 @@
         </div>
 
         <div class="feature-card">
-          <div class="feature-badge badge-purple">Clinical Intelligence</div>
-          <h3>SOAP, DAP, BIRP & CBT Matrix</h3>
-          <p>Structures dialogue into standardized clinical psychiatric formats. Evaluates cognitive distortions, affective valence (-5.0 to +5.0), and monitors therapeutic working alliance over months.</p>
-          <div class="code-chip">DSM-5-TR Differential • On-Device Apple Models</div>
+          <div class="feature-badge badge-purple">Clinical Templates</div>
+          <h3>SOAP, DAP, BIRP &amp; CBT Note Templates</h3>
+          <p>Provides on-device real-time transcription with speaker labels and standardized blank clinical note templates (SOAP, DAP, BIRP, and CBT) that you complete yourself. The app does not generate notes, analyze cognitive distortions, or suggest diagnoses.</p>
+          <div class="code-chip">Clinician-Completed Templates • Encrypted Local Vault</div>
         </div>
 
         <div class="feature-card">
@@ -562,21 +783,47 @@
           <p>Use Apple Continuity Microphone or pair iPhone as a standalone pocket companion via local Bonjour peer-to-peer encryption. Instant 2-second AirDrop import to your desktop Studio.</p>
           <div class="code-chip">P2P Local Bonjour • Zero Router Port Forwarding</div>
         </div>
+
+        <div class="feature-card">
+          <div class="feature-badge badge-mint">Crisis Intervention</div>
+          <h3>Stanley-Brown Safety Plan Studio</h3>
+          <p>Co-author standardized 6-step suicide prevention plans with clients. Supports instant export to native Apple Wallet (.pkpass) for immediate crisis card access on iPhone and Apple Watch.</p>
+          <div class="code-chip">Apple Wallet (.pkpass) • Local Secure Enclave Pass</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-badge badge-cyan">Psychometrics</div>
+          <h3>Clinical Screener Forms &amp; Local Logs</h3>
+          <p>Built-in standardized clinical screener forms—PHQ-9 (Depression), GAD-7 (Anxiety), and Columbia C-SSRS—that record screener scores you enter locally in encrypted SQLCipher storage.</p>
+          <div class="code-chip">PHQ-9 • GAD-7 • C-SSRS • Clinician-Entered Scores</div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-badge badge-purple">Discreet Pacing</div>
+          <h3>Apple Watch Haptic Clinical Copilot</h3>
+          <p>Preserve therapeutic rapport without glancing at the clock. Silent wrist haptic pulses notify you at 40 min (wrap-up), 48 min (summary), and 50 min (close), with real-time therapist HRV biofeedback.</p>
+          <div class="code-chip">WatchOS Haptic Pacing • Somatic Countertransference HRV</div>
+        </div>
       </div>
     </section>
 
     <section id="languages" class="languages-card">
       <div class="feature-badge badge-mint">Global Clinical Standard</div>
-      <h2 style="font-size: 2rem; margin-bottom: 12px;">Standardized in 5 Languages</h2>
-      <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">
-        Clinical psychology and psychiatric terminologies fully localized according to APA and DSM-5-TR standards.
+      <h2 style="font-size: 2rem; margin-bottom: 12px;">Standardized in 10 Global Languages</h2>
+      <p style="color: var(--text-muted); max-width: 680px; margin: 0 auto;">
+        Clinical psychology, psychiatry, and psychotherapy terminologies fully localized according to APA, DSM-5-TR, ICD-11, and international health authority guidelines.
       </p>
       <div class="lang-pills">
         <div class="lang-pill"><span>繁體中文</span> (Traditional Chinese)</div>
-        <div class="lang-pill"><span>简体中文</span> (Simplified Chinese)</div>
         <div class="lang-pill"><span>English</span> (International)</div>
+        <div class="lang-pill"><span>简体中文</span> (Simplified Chinese)</div>
         <div class="lang-pill"><span>日本語</span> (Japanese)</div>
         <div class="lang-pill"><span>한국어</span> (Korean)</div>
+        <div class="lang-pill"><span>Español</span> (Spanish)</div>
+        <div class="lang-pill"><span>Deutsch</span> (German)</div>
+        <div class="lang-pill"><span>Français</span> (French)</div>
+        <div class="lang-pill"><span>Português</span> (Portuguese)</div>
+        <div class="lang-pill"><span>Italiano</span> (Italian)</div>
       </div>
     </section>
 
@@ -584,7 +831,7 @@
       <div class="feature-badge badge-mint" style="margin-bottom: 14px;">Official Clinical Support</div>
       <h2 style="font-size: 2.1rem; font-weight: 700; margin-bottom: 12px; color: #ffffff;">Clinician Support & Technical Assistance</h2>
       <p style="color: var(--text-muted); max-width: 640px; margin: 0 auto 28px; font-size: 1.05rem;">
-        Need technical assistance, deployment onboarding, or have questions regarding zero-knowledge cryptographic verification and Apple Neural Engine performance? Our support engineering desk is at your service.
+        Need technical assistance, deployment onboarding, or have questions regarding zero-knowledge cryptographic verification and on-device privacy architecture? Our support engineering desk is at your service.
       </p>
       <div style="display: flex; justify-content: center; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 24px;">
         <a href="mailto:howly7777777@gmail.com" class="btn-primary" style="font-size: 1.05rem; padding: 14px 28px;">
@@ -608,7 +855,7 @@
         CLINICAL ADMINISTRATIVE MEMORANDUM & NON-DIAGNOSTIC NOTICE
       </div>
       <p class="disclaimer-text">
-        Sanctuary Aegis functions strictly as an administrative scribe assistant under licensed clinical supervision. It does not provide autonomous clinical diagnosis, psychiatric prescriptions, or triage emergency interventions (compliant with FDA 21 CFR 860 and Apple App Store Review Guideline 1.4.1). Diagnostic and legal therapeutic authority resides exclusively with the attending clinician.
+        Sanctuary Aegis provides on-device transcription, blank clinical note templates, and local record management for licensed mental health professionals. All clinical notes are written by the clinician; the app does not generate notes, diagnoses, psychiatric prescriptions, or emergency triage recommendations, and does not constitute a medical device (FDA 21 CFR 860 and Apple App Store Review Guideline 1.4.1). Diagnostic and legal therapeutic authority resides exclusively with the attending clinician.
       </p>
     </div>
 
@@ -626,5 +873,29 @@
       </div>
     </footer>
   </div>
+
+  <!-- Universal Interactive Smart App Banner -->
+  <aside id="smartBanner" class="smart-app-banner" role="banner" aria-label="App Store Download Banner">
+    <div class="smart-banner-info">
+      <svg class="smart-banner-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="100" height="100" rx="22" fill="#0B132B"/>
+        <path d="M50 15L78 28V52C78 68.5 66 81.5 50 86C34 81.5 22 68.5 22 52V28L50 15Z" fill="#1E293B" stroke="#34D399" stroke-width="2.5"/>
+        <path d="M50 32C44.477 32 40 36.477 40 42V52C40 57.523 44.477 62 50 62C55.523 62 60 57.523 60 52V42C60 36.477 55.523 32 50 32Z" stroke="#F1F5F9" stroke-width="2.5" fill="none"/>
+        <path d="M34 48C34 56.837 41.163 64 50 64C58.837 64 66 56.837 66 48" stroke="#34D399" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="50" y1="64" x2="50" y2="72" stroke="#34D399" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <div class="smart-banner-text">
+        <div class="smart-banner-title">Sanctuary Aegis</div>
+        <div class="smart-banner-sub">
+          <span class="smart-banner-stars">★★★★★</span>
+          <span>100% On-Device Transcription &amp; Note Templates</span>
+        </div>
+      </div>
+    </div>
+    <div class="smart-banner-actions">
+      <a href="https://apps.apple.com/app/sanctuary-aegis-clinicalscribe/id6737158933" target="_blank" rel="noopener" class="smart-banner-btn">GET</a>
+      <button class="smart-banner-close" onclick="document.getElementById('smartBanner').style.display='none'" aria-label="Dismiss banner">✕</button>
+    </div>
+  </aside>
 </body>
 </html>
